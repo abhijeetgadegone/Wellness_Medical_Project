@@ -1,0 +1,154 @@
+/* Services.css */
+.services-section {
+  background-color: #ffffff;
+}
+
+.services-section h2 {
+  font-size: 60px;
+  line-height: 69px;
+  color: #000000;
+}
+
+.services-section p.lead {
+  font-size: 30px;
+  color: #000000;
+}
+
+.services-section .bg-light-green {
+  background-color: #f4fff4; /* Original background color */
+}
+
+.services-section .service-card {
+  background-color: transparent; /* Card background is transparent, image itself has background */
+  overflow: hidden;
+  width: 100%;
+  max-width: 420px; /* Max width for each card as per original */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px; /* Add some padding around the image/text */
+  /* Ensure consistent height for all cards */
+  min-height: 400px; /* Adjusted to a smaller value to reduce initial empty space */
+  justify-content: flex-start; /* Align content to the top */
+  position: relative; /* Needed for positioning text absolutely if desired, or just for hover effect */
+}
+
+.services-section .service-card .card-img-top-wrapper {
+  width: 266px; /* Consistent image width */
+  height: 308px; /* Consistent image height for all cards */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  background-color: #d9d9d9; /* Placeholder background */
+  overflow: hidden; /* Ensure zoom-out effect doesn't break layout */
+}
+
+.services-section .service-card .service-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px; /* Image border-radius */
+  transition: transform 0.3s ease-in-out; /* Smooth transition for zoom effect */
+}
+
+.services-section .service-card:hover .service-image {
+  transform: scale(0.95); /* Zoom out effect on hover */
+}
+
+.services-section .service-card h3 {
+  font-size: 30px;
+  margin-top: 15px; /* Space between image and title */
+  color: #000000; /* Standardized text color for all cards */
+  font-weight: 600; /* Standardized font weight for all cards */
+  margin-bottom: 10px; /* Space between title and description */
+}
+
+.services-section .service-card .card-text {
+  font-size: 18px; /* Adjust font size as needed */
+  color: #555; /* Slightly darker grey for readability */
+  text-align: center;
+  opacity: 0; /* Initially hidden */
+  max-height: 0; /* Collapse height when hidden */
+  overflow: hidden; /* Hide overflow content */
+  transition: opacity 0.3s ease-in-out, max-height 0.3s ease-in-out; /* Smooth transition for appearance */
+  padding: 0 10px; /* Add horizontal padding to text */
+}
+
+.services-section .service-card:hover .card-text {
+  opacity: 1; /* Show on hover */
+  max-height: 150px; /* Expand height to show text (adjust as needed for text length) */
+}
+
+
+/* Removed specific styles for .featured-card to ensure equal layout and style */
+/* .services-section .service-card.featured-card .card-img-top-wrapper {
+  height: 468px;
+}
+.services-section .service-card.featured-card h3 {
+  color: #679359;
+  font-weight: 700;
+} */
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .services-section h2 {
+    font-size: 45px;
+    line-height: normal;
+  }
+  .services-section p.lead {
+    font-size: 22px;
+  }
+  .services-section .btn {
+    width: 100%;
+  }
+  .services-section .service-card {
+    max-width: 350px; /* Adjust max-width for tablets */
+    min-height: 400px; /* Adjusted min-height for tablets */
+  }
+  .services-section .service-card .card-img-top-wrapper {
+    width: 200px;
+    height: 230px;
+  }
+  .services-section .service-card h3 {
+    font-size: 24px;
+  }
+  .services-section .service-card .card-text {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .services-section h2 {
+    font-size: 35px;
+  }
+  .services-section p.lead {
+    font-size: 18px;
+  }
+  .services-section .service-card {
+    max-width: 100%; /* Full width on smaller mobiles */
+    min-height: 350px; /* Adjusted min-height for smaller mobiles */
+  }
+  .services-section .service-card .card-img-top-wrapper {
+    width: 266px; /* Revert to original size for better look on small screens if space allows */
+    height: 308px;
+  }
+  .services-section .service-card h3 {
+    font-size: 28px;
+  }
+  .services-section .service-card .card-text {
+    font-size: 16px;
+    opacity: 1; /* Always show text on smaller screens */
+    max-height: fit-content; /* Allow text to take full height */
+  }
+}
+
+@media (max-width: 575.98px) {
+  .services-section .service-card .card-img-top-wrapper {
+    width: 100%; /* Make image wrapper full width */
+    height: 250px; /* Fixed height for consistency */
+  }
+  .services-section .service-card {
+    min-height: 300px; /* Further adjust min-height for very small screens */
+  }
+}

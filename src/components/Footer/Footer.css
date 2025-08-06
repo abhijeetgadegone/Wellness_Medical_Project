@@ -1,0 +1,100 @@
+/* Footer.css */
+.footer {
+  background-color: #679359; /* Green background */
+  color: #ffffff;
+  padding: 80px 0;
+}
+
+.footer .logo-footer {
+  font-size: 40px;
+  line-height: 60px;
+  color: #ffffff;
+}
+
+.footer .contact-info p {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.footer .contact-info p.fw-bold {
+  font-weight: 600;
+}
+
+.footer .social-links img {
+  filter: brightness(0) invert(1); /* Make social icons white */
+  transition: transform 0.3s ease;
+}
+
+.footer .social-links .social-icon-hover:hover img {
+  transform: translateY(-3px) scale(1.1);
+}
+
+.footer .footer-links-list li a {
+  padding: 8px 0;
+  display: block;
+  font-size: 14px;
+  line-height: 21px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer .footer-links-list li a.link-hover:hover {
+  color: #e0efdb !important; /* Lighter green on hover */
+  transform: translateX(5px);
+}
+
+.footer .footer-divider {
+  border-top: 1px solid rgba(255, 255, 255, 0.5); /* Lighter divider */
+}
+
+.footer .footer-policy-links .list-inline-item {
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.footer .footer-policy-links .list-inline-item a {
+  transition: color 0.3s ease;
+}
+
+.footer .footer-policy-links .list-inline-item a.link-hover:hover {
+  color: #e0efdb !important; /* Lighter green on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .footer .logo-footer {
+    font-size: 30px;
+  }
+  .footer .contact-info,
+  .footer .social-links,
+  .footer .footer-links-list,
+  .footer .footer-policy-links {
+    text-align: center;
+    justify-content: center;
+  }
+  .footer .footer-links-list li a {
+    padding: 5px 0;
+  }
+  .footer .row > div {
+    margin-bottom: 20px; /* Add space between columns */
+  }
+  .footer .row:last-child > div {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .footer {
+    padding: 40px 0;
+  }
+  .footer .logo-footer {
+    font-size: 25px;
+  }
+  .footer .contact-info p,
+  .footer .footer-links-list li a,
+  .footer .footer-policy-links .list-inline-item {
+    font-size: 12px;
+  }
+  .footer .social-links {
+    gap: 10px;
+  }
+}

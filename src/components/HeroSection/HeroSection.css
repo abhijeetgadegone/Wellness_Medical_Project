@@ -1,0 +1,285 @@
+/* HeroSection.css */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f8fcf8; /* Softer, lighter background */
+  display: flex;
+  align-items: center;
+  overflow: hidden; /* Hide overflowing elements for decorative particles */
+}
+
+.hero-background-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* More natural, subtle gradient */
+  background: linear-gradient(to bottom right, #eaf5eb, #d8e8d8);
+  z-index: 0;
+  opacity: 0.8; /* Softer background presence */
+}
+
+/* Decorative particles for a natural, subtle effect */
+.hero-decorative-particle {
+  position: absolute;
+  background-color: rgba(175, 203, 175, 0.3); /* Subtle green tint */
+  border-radius: 50%;
+  opacity: 0;
+  animation: floatEffect 15s infinite ease-in-out; /* Gentle floating animation */
+  pointer-events: none; /* Ensure it doesn't interfere with interactions */
+}
+
+.hero-decorative-particle:nth-child(1) {
+  width: 30px;
+  height: 30px;
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.hero-decorative-particle:nth-child(2) {
+  width: 20px;
+  height: 20px;
+  top: 60%;
+  left: 90%;
+  animation-delay: 3s;
+}
+
+.hero-decorative-particle:nth-child(3) {
+  width: 40px;
+  height: 40px;
+  top: 80%;
+  left: 20%;
+  animation-delay: 6s;
+}
+
+.hero-decorative-particle:nth-child(4) {
+  width: 25px;
+  height: 25px;
+  top: 30%;
+  left: 70%;
+  animation-delay: 9s;
+}
+
+@keyframes floatEffect {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  25% {
+    transform: translateY(-10px) translateX(5px) rotate(5deg);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  75% {
+    transform: translateY(10px) translateX(-5px) rotate(-5deg);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+}
+
+.hero-content-container {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+  /* Use Bootstrap's container for consistent padding and max-width */
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif; /* More elegant, inviting font */
+  font-size: 52px; /* Slightly larger for impact */
+  font-weight: 700;
+  color: #2b573e; /* Deeper, more earthy green */
+  margin-bottom: 25px; /* Increased margin */
+  line-height: 1.1;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05); /* Subtle text shadow */
+}
+
+.hero-subtitle {
+  font-family: 'Open Sans', sans-serif; /* Readable, clean font */
+  font-size: 22px; /* Slightly larger */
+  color: #4a4a4a; /* Softer black */
+  margin-bottom: 40px; /* Increased margin */
+  line-height: 1.6;
+  max-width: 600px; /* Constrain width for better readability */
+  margin-left: auto;
+  margin-right: auto; /* Center on smaller screens */
+}
+
+.btn-primary-custom {
+  background-color: #4CAF50; /* A classic, friendly green */
+  color: white;
+  padding: 14px 35px; /* Slightly more padding */
+  border-radius: 35px; /* More rounded */
+  font-size: 18px; /* Larger font */
+  font-weight: 600;
+  border: none;
+  transition: all 0.3s ease-in-out; /* Smoother transition */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.btn-primary-custom:hover {
+  background-color: #388E3C; /* Darker green on hover */
+  transform: translateY(-2px); /* Slight lift effect */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.happy-patients {
+  display: flex;
+  align-items: center;
+  margin-top: 40px; /* Increased margin */
+}
+
+.patient-avatars {
+  display: flex;
+  margin-right: 20px; /* Increased margin */
+}
+
+.patient-avatar {
+  width: 55px; /* Slightly larger avatars */
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff; /* Thicker white border */
+  margin-right: -15px; /* Increased overlap */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow on avatars */
+}
+
+.patient-avatar:first-child {
+  z-index: 3; /* Ensure the first avatar is on top */
+}
+
+.patient-avatar:nth-child(2) {
+  z-index: 2;
+}
+
+.patient-avatar:last-child {
+  margin-right: 0;
+  z-index: 1;
+}
+
+.patients-count {
+  display: flex;
+  flex-direction: column;
+}
+
+.count {
+  font-size: 28px; /* Larger count */
+  font-weight: bold;
+  color: #2b573e; /* Matching title color */
+}
+
+.label {
+  font-size: 16px; /* Slightly larger label */
+  color: #4a4a4a; /* Matching subtitle color */
+  font-weight: 500;
+}
+
+.hero-main-image {
+  width: 100%;
+  max-width: 650px; /* Slightly larger max-width */
+  height: auto;
+  border-radius: 15px; /* More rounded corners */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); /* More prominent shadow */
+  transition: transform 0.3s ease-in-out;
+}
+
+.hero-main-image:hover {
+  transform: translateY(-5px); /* Slight lift on hover */
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .hero-section {
+    padding: 80px 0;
+    min-height: auto;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-subtitle {
+    font-size: 20px;
+  }
+
+  .hero-content-container {
+    text-align: center;
+  }
+
+  .happy-patients {
+    justify-content: center;
+  }
+
+  .btn-primary-custom {
+    margin: 0 auto;
+  }
+
+  .hero-main-image {
+    margin-top: 60px; /* More space above image */
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+
+  .count {
+    font-size: 24px;
+  }
+
+  .patient-avatar {
+    width: 45px;
+    height: 45px;
+  }
+
+  .hero-main-image {
+    max-width: 90%; /* Adjust for smaller screens */
+    margin-left: auto;
+    margin-right: auto;
+    display: block; /* Center the image */
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 30px;
+  }
+
+  .hero-subtitle {
+    font-size: 16px;
+    padding: 0 10px;
+  }
+
+  .btn-primary-custom {
+    font-size: 16px;
+    padding: 12px 25px;
+  }
+
+  .patient-avatar {
+    width: 40px;
+    height: 40px;
+  }
+
+  .count {
+    font-size: 20px;
+  }
+
+  .label {
+    font-size: 14px;
+  }
+}

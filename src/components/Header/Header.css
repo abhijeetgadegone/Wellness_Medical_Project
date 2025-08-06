@@ -1,0 +1,117 @@
+/* Header.css */
+.header {
+  background-color: #f4fff4; /* Light green background */
+  width: 100%;
+  z-index: 1030; /* Ensure it stays on top */
+  transition: transform 0.3s ease-in-out; /* Smooth transition for hide/show */
+}
+
+.header.navbar-hidden {
+  transform: translateY(-100%); /* Hide the navbar by moving it up */
+}
+
+.header .navbar-brand.logo {
+  font-size: 35px;
+  line-height: normal;
+  color: #679359;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.header .navbar-brand.logo:hover {
+  transform: scale(1.05);
+}
+
+.header .navbar-nav .nav-link {
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: normal;
+  padding: 10px 15px; /* Adjust padding for links */
+  transition: color 0.3s ease, transform 0.3s ease, font-weight 0.3s ease; /* Add font-weight to transition */
+  font-weight: 300; /* Default light font weight for all links */
+}
+
+.header .navbar-nav .nav-link:hover {
+  color: #679359 !important; /* Highlight on hover */
+  transform: translateY(-2px);
+}
+
+/* Active navigation link styling */
+.header .navbar-nav .nav-link.active-nav-link {
+  font-weight: 600; /* Make active link bold */
+  color: #679359 !important; /* Highlight active link with green color */
+  /* You can add other styles like an underline or border if desired */
+  border-bottom: 2px solid #679359; /* Example: add an underline */
+  padding-bottom: 8px; /* Adjust padding to make space for underline */
+}
+
+/* Remove the specific bolding for the first child, as it's now dynamic */
+/* .header .navbar-nav .nav-item:first-child .nav-link {
+  font-weight: 600;
+} */
+
+/* Responsive adjustments for the header */
+@media (min-width: 992px) { /* Apply centering only for laptop views and wider */
+  .header .navbar-collapse {
+    flex-grow: 1; /* Allow collapse div to take available space */
+    justify-content: center; /* Center content within the collapse div */
+  }
+  .header .navbar-nav {
+    flex-direction: row; /* Ensure links are in a row */
+    justify-content: center; /* Center the nav items themselves */
+    margin-left: auto; /* Remove default left margin from Bootstrap */
+    margin-right: auto; /* Remove default right margin from Bootstrap */
+  }
+}
+
+@media (max-width: 991.98px) {
+  .header {
+    transform: translateY(0%) !important; /* Ensure navbar is always visible on smaller screens */
+  }
+  .header .navbar-collapse {
+    background-color: #f4fff4;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+  .header .navbar-nav {
+    align-items: flex-start;
+  }
+  .header .navbar-nav .nav-link {
+    width: 100%;
+    text-align: left;
+    padding-bottom: 10px; /* Reset padding for mobile */
+    border-bottom: none; /* Remove underline for mobile */
+  }
+  .header .btn {
+    width: 100%;
+    margin-top: 15px;
+  }
+}
+
+/* Log In link base style */
+.login-nav-link {
+  transition: color 0.3s ease, font-weight 0.3s ease;
+}
+
+/* When Log In is active */
+.active-login-link {
+  color: #007BFF; /* Primary blue */
+  font-weight: 600;
+  border-bottom: 2px solid #007BFF;
+  padding-bottom: 8px;
+}
+
+/* Hover effect */
+.login-nav-link:hover {
+  color: #0056b3;
+  font-weight: 500;
+}
+.active-login-link {
+  color: #679359;
+  font-weight: 600;
+  border-bottom: 2px solid #679359;
+}
+.login-nav-link:hover {
+  color: #4e6d3b;
+}

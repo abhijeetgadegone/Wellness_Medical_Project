@@ -1,0 +1,17 @@
+/* src/pages/SecondPage.css */
+/* General styling for the second page container */
+.second-page {
+  background-color: #ffffff; /* Consistent background with home page */
+  min-height: 100vh; /* Ensure it takes at least full viewport height */
+  display: flex;
+  flex-direction: column;
+}
+
+.second-page main {
+  flex-grow: 1; /* Allows main content to take up available space */
+}
+
+/* Ensure sections on this page also respect the fixed header */
+.second-page section {
+  scroll-margin-top: 100px; /* Consistent with App.css for fixed header offset */
+}

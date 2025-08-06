@@ -1,0 +1,172 @@
+/* Global styles from original globals.css and styleguide.css, adapted for React */
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+/* Font imports are now handled in index.html, but keeping a fallback or for clarity */
+ @import url("https://fonts.googleapis.com/css?family=Rufina:700|Open+Sans:400,700,600|Poppins:700,600|Roboto:400|Nunito+Sans:300,600"); */
+
+html {
+  scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  font-family: 'Open Sans', sans-serif; /* Default font */
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+/* Base styles for buttons to ensure consistency and add hover effects */
+.btn-custom {
+  transition: all 0.3s ease;
+  border-radius: 10px;
+  padding: 13px 16px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 25.6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-primary-custom {
+  background-color: #679359;
+  color: #ffffff;
+  border: 1px solid #679359;
+  box-shadow: 0px 4px 4px rgba(103, 147, 89, 0.4); /* Adjusted shadow for primary */
+}
+
+.btn-primary-custom:hover {
+  background-color: #5a7f4e;
+  border-color: #5a7f4e;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 6px rgba(103, 147, 89, 0.6);
+}
+
+.btn-outline-custom {
+  background-color: transparent;
+  color: #679359;
+  border: 1px solid #679359;
+  box-shadow: 0px 4px 4px rgba(20, 134, 245, 0.25); /* Original shadow for outline */
+}
+
+.btn-outline-custom:hover {
+  background-color: #679359;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 6px rgba(20, 134, 245, 0.4);
+}
+
+/* Card hover effect */
+.card-hover-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover-effect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Specific styles for elements that need custom fonts */
+.font-rufina {
+  font-family: 'Rufina', serif;
+}
+
+.font-open-sans {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+.font-nunito-sans {
+  font-family: 'Nunito Sans', sans-serif;
+}
+
+/* Utility classes for text colors */
+.text-green {
+  color: #679359;
+}
+
+.text-dark {
+  color: #000000;
+}
+
+.text-light {
+  color: #ffffff;
+}
+
+/* Ensure images are responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* General layout adjustments */
+.section-padding {
+  padding: 80px 0; /* Consistent vertical padding for sections */
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 40px 0;
+  }
+}
+
+/* Specific adjustments for original styles that might be hard to map directly to Bootstrap */
+.home-page .div {
+  /* This was a fixed width container, now it will be fluid with Bootstrap containers */
+  /* width: 1440px; */
+  /* height: 6575px; */ /* Height will be determined by content */
+  background-color: #ffffff;
+}
+
+/* Adjustments for fixed header */
+body {
+  padding-top: 84px; /* Space for fixed header */
+}
+
+/* Custom input styles for forms */
+.form-control-custom {
+  background-color: rgba(0, 0, 0, 0.05); /* #0000000d */
+  border: 1px solid rgba(0, 0, 0, 0.2); /* #00000033 */
+  border-radius: 5px;
+  padding: 12px 14px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.6); /* #00000099 */
+  font-size: 15px;
+  letter-spacing: -0.15px;
+  line-height: normal;
+  width: 100%; /* Ensure it takes full width of its parent column */
+}
+
+.form-control-custom::placeholder {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.form-control-custom:focus {
+  border-color: #679359;
+  box-shadow: 0 0 0 0.25rem rgba(103, 147, 89, 0.25);
+}
+
+/* Override Bootstrap's default focus outline for buttons */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+
+
+
+
+
+

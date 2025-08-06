@@ -1,0 +1,45 @@
+/* CtaSection.css */
+.cta-section {
+  background-color: #ffffff;
+}
+
+.cta-section .bg-green {
+  background-color: #679359;
+}
+
+.cta-section h2 {
+  font-size: 60px;
+  line-height: 68.7px;
+  color: #ffffff;
+}
+
+.cta-section .cta-image {
+  max-width: 249px; /* Original width */
+  height: 287px; /* Original height */
+  object-fit: cover;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .cta-section h2 {
+    font-size: 45px;
+    line-height: normal;
+  }
+  .cta-section .cta-image {
+    max-width: 200px;
+    height: auto;
+    margin-top: 30px;
+  }
+  .cta-section .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .cta-section h2 {
+    font-size: 35px;
+  }
+  .cta-section .cta-image {
+    max-width: 150px;
+  }
+}

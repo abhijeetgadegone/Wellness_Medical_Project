@@ -1,0 +1,48 @@
+/* AboutClinic.css */
+.about-clinic {
+  background-color: #ffffff;
+}
+
+.about-clinic .clinic-image {
+  max-width: 513px; /* Original width */
+  height: 450px; /* Original height */
+  object-fit: cover;
+  border-radius: 15px; /* Added for better aesthetics */
+}
+
+.about-clinic .about-content h2 {
+  font-size: 60px;
+  color: #000000;
+}
+
+.about-clinic .about-content p.lead {
+  font-size: 30px;
+  color: #000000;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .about-clinic .clinic-image {
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+  }
+  .about-clinic .about-content h2 {
+    font-size: 45px;
+  }
+  .about-clinic .about-content p.lead {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .about-clinic .about-content h2 {
+    font-size: 35px;
+  }
+  .about-clinic .about-content p.lead {
+    font-size: 18px;
+  }
+  .about-clinic .btn {
+    width: 100%;
+  }
+}
